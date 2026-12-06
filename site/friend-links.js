@@ -5,7 +5,7 @@
  *   yunji = 云迹 · 云崽档案  https://www.yunji.xyz/
  *   kzn   = 絆 · 高情厚意档案 https://hinotoyk.github.io/kzn-web/dist/
  *   jbis  = JBIS LS Rank榜（種牡馬ランキング） https://hinotoyk.github.io/jbis-sire-rank-history/
- *   rc    = Racing Calendar（出走表） https://hinotoyk.github.io/racing-calendar/
+ *   rc    = Racing Calendar（出走表） https://hinotoyk.github.io/racing-calendar-test/
  *
  * ★ 增删站点 / 改文案 / 改 URL：四站同名文件必须同步修改
  *   （yunji-web front/public/ 、kzn-web front/public/ 、jbis-sire-rank-history site/ 、
@@ -52,7 +52,7 @@
     {
       id: "rc", logo: "RC", color: "#0aa7a0",
       name: "Racing Calendar", sub: "",
-      url: "https://hinotoyk.github.io/racing-calendar/",
+      url: "https://hinotoyk.github.io/racing-calendar-test/",
       desc: "一键生成出马表"
     }
   ];

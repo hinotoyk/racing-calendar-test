@@ -4,7 +4,7 @@
 
 import { createGrid, shortRaceName } from "./share-grid.js";
 
-const SHARE_URL = "https://hinotoyk.github.io/racing-calendar";
+const SHARE_URL = "https://hinotoyk.github.io/racing-calendar-test";
 const WEEKDAY = ["日", "月", "火", "水", "木", "金", "土"];
 
 // 分享卡可追加的列（主表已采集字段；顺序即勾选后的列序）

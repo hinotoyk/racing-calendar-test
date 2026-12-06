@@ -58,8 +58,8 @@
  *
  * 用法：
  *   <div id="entries"></div>
- *   <script src="https://hinotoyk.github.io/racing-calendar/embed/entries-table.js"></script>
- *   RC_ENTRIES_EMBED.mount(el, { base: "https://hinotoyk.github.io/racing-calendar/",
+ *   <script src="https://hinotoyk.github.io/racing-calendar-test/embed/entries-table.js"></script>
+ *   RC_ENTRIES_EMBED.mount(el, { base: "https://hinotoyk.github.io/racing-calendar-test/",
  *                                sire: "コントレイル" });
  *
  * API：
@@ -69,7 +69,7 @@
  *   RC_ENTRIES_EMBED.mount(el, opts)   → Promise                load + render + 状态管理
  *
  * opts：
- *   base    （必填）本站根 URL，如 "https://hinotoyk.github.io/racing-calendar/"
+ *   base    （必填）本站根 URL，如 "https://hinotoyk.github.io/racing-calendar-test/"
  *   sire    （必填）種牡馬日文名（JBIS 原形；宿主从自家 config 的种马名取，
  *           与数据行 sire 字段同源同写法）。未传/空 → 不按种马筛（出全表，调试用）
  *   days    未来侧展示的有数据日期数（默认 4）；今天之前的日期收进底部
