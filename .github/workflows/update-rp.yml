@@ -8,15 +8,18 @@ run-name: update-rp · ${{ inputs.slot || 'cron' }}
 # 一律 307 回 /racecards，?date= 参数被忽略）。也就是说当天英国卡只能在英国当天内抓到，
 # 缺一次即永久丢失（11-11 / 11-23 / 11-28 三次实例）。
 #
-# 而 GitHub schedule 的启动延迟是**系统性**的：实测 13 个样本，中位 +8.8 小时、最坏 +9.9 小时。
-# 原单一 14:00Z 档因此实际启动于英国 22:48~23:54，离午夜只剩 0.1~1.2 小时 —— 11-23 与 11-28
-# 的整批丢卡都发生在那个尾巴上。
+# ## 2026-12-06 变更：调度移交洛杉矶 VPS（漂移消除后档位重排）
+# 原三档（05/09/12Z）的时间点其实是「设计意图 − 8.8h 漂移」的补偿值。改由 VPS 定时派发
+# workflow_dispatch 后漂移消失，实际落点会整体前移 8~9 小时，档位语义全部错位
+# （尤其档3 12:00Z 会真的落在英国 12:00，此时美国早场尚未开跑）。
+# 因此按「英国白天均匀分布 + 覆盖美国早场 + 末档留足余量」重排：
+#   档1 UK 09:00 = 09:00Z = CST 17:00 —— 早场卡片 + 前夜非 runner 落地
+#   档2 UK 15:00 = 15:00Z = CST 23:00 —— 日间校正（英国下午场开跑后）
+#   档3 UK 20:00 = 20:00Z = CST 04:00 —— 全景快照，含美国早场；距午夜 4 小时余量
+# 本文件只保留 **单档兜底 cron**（见 on.schedule）：VPS 挂掉时仍有至少一次落在午夜前。
+# 派发时传 inputs.slot=slot1/slot2/slot3，用于区分 backfill 与 concurrency 组。
 #
-# 新方案：三档 + 只做增量，任一天至少有三次机会落在英国白天内。
-#   档1 05:00Z（名义英国 05:00 / 典型实际 13:48）：兜底，余量 9 小时 → 漂到 14:54 仍当天
-#   档2 09:00Z（典型 17:48）：非 runner 名单落地后的校正
-#   档3 12:00Z（典型 20:48）：全景快照（含美国早场）
-# 三档都跑 --countries all：SL 一份索引本就包含所有国家，按赛区拆只省请求却要多维护 workflow。
+# 历史（漂移补偿时代）：档1 05:00Z 典型实际 13:48 / 档2 09:00Z 典型 17:48 / 档3 12:00Z 典型 20:48。
 #
 # ## 幂等与增量
 # 重复执行由 collect-sources.js 的 fingerprint + guardOverwrite + writeDocSafe 三道闸保证：
@@ -33,9 +36,11 @@ run-name: update-rp · ${{ inputs.slot || 'cron' }}
 # 前置要求：Settings → Pages → Source = GitHub Actions；
 #           Settings → Actions → General → Workflow permissions = Read and write permissions
 on:
-  # [test] 移除 schedule：改由洛杉矶 VPS 定时派发 workflow_dispatch
-  #   原 cron：'0 5 * * *'(档1) / '0 9 * * *'(档2) / '0 12 * * *'(档3)
-  #   VPS 派发时按档位传 slot=slot1/slot2/slot3，用于区分 backfill 与 concurrency 组
+  # 单档兜底：主调度在洛杉矶 VPS（UK 09/15/20 = CST 17/23/04）。
+  # 这里定 UTC 12:00（CST 20:00）——沿用旧档3 的实测经验，叠加 +8.8h 漂移后典型落在 UK 20:48，
+  # 仍在美国早场之后、英国午夜之前，是「VPS 全挂」时唯一能救回当天英国卡的档。
+  schedule:
+    - cron: '0 12 * * *'
   workflow_dispatch:
     inputs:
       slot:
@@ -95,10 +100,10 @@ jobs:
       # 美国夜场卡片常在 SL 首次采集时还没放出馬表（races 有、runners 空）→ 事后用历史单场
       # 结果页 rides 回填（racecards 对历史日期 307，无法重采）。只处理 pending 文档；
       # 已补好则 0 请求、0 改动，不产生提交。教训见 2026-11-23：278 场空壳无人补。
-      # 只在档1（05:00Z）跑：此时前一夜的美洲夜场刚跑完，结果页齐备；三档都跑只会对尚未
-      # 开跑的场次反复撞 404，白耗请求。
+      # 只在档1（UK 09:00）跑：此时前一夜的美洲夜场刚跑完，结果页齐备；三档都跑只会对尚未
+      # 开跑的场次反复撞 404，白耗请求。兜底的 schedule 档不跑（它落在 UK 20:48，时机不对）。
       - name: Backfill pending RP racecards
-        if: inputs.slot == 'slot1' || github.event.schedule == '0 5 * * *'
+        if: inputs.slot == 'slot1'
         timeout-minutes: 60
         continue-on-error: true
         run: node src/backfill-rp-pending.js --delay 900 2>&1 | tee -a test-logs/rp.log
