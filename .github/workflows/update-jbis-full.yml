@@ -12,8 +12,7 @@ name: update-data · 全量采集（日本源）
 # 前置要求：Settings → Pages → Source = GitHub Actions；
 #           Settings → Actions → General → Workflow permissions = Read and write permissions
 on:
-  schedule:
-    - cron: '0 18 * * *'   # UTC 18:00 = 北京 02:00 / JST 03:00 · JBIS（今天起 3 天）
+  # [test] 移除 schedule：改由洛杉矶 VPS 定时派发 workflow_dispatch（原 cron '0 18 * * *'）
   workflow_dispatch:
 
 permissions:

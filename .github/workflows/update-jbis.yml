@@ -17,8 +17,7 @@ name: update-data · 枠順补采
 # 前置要求：Settings → Pages → Source = GitHub Actions；
 #           Settings → Actions → General → Workflow permissions = Read and write permissions
 on:
-  schedule:
-    - cron: '0 3,15 * * *'   # UTC 03:00 / 15:00 = 北京 11:00 / 23:00 · 枠順/馬番 补采
+  # [test] 移除 schedule：改由洛杉矶 VPS 定时派发 workflow_dispatch（原 cron '0 3,15 * * *'）
   workflow_dispatch:
 
 permissions:

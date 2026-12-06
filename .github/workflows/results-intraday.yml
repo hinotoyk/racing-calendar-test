@@ -10,8 +10,7 @@ name: results-intraday · 日本源赛果增量采集
 # 完整性校验在本地脚本完成：只放前三名 / 名次缺号 / 人气未齐 → partial 不入库，下轮重抓。
 # 欧美源已拆到 results-intraday-rp.yml（每 6 小时一轮）。
 on:
-  schedule:
-    - cron: '0 0-12 * * *'
+  # [test] 移除 schedule：改由洛杉矶 VPS 定时派发 workflow_dispatch（原 cron '0 0-12 * * *'）
   workflow_dispatch:
 
 permissions:

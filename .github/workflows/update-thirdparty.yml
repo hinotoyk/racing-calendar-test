@@ -42,8 +42,7 @@ name: update-data · 第三方源（TJK 土耳其 + 南美三国）
 # 与其它档一致：GITHUB_TOKEN 的 push 不会触发 deploy.yml，所以本档自己 build + 发布 Pages；
 # 共用 concurrency group `pages` 串行，避免并发发布互相踩。
 on:
-  schedule:
-    - cron: '0 2 * * *'   # UTC 02:00 = 土耳其 05:00 / 北京 10:00 · 采集今天+明天
+  # [test] 移除 schedule：改由洛杉矶 VPS 定时派发 workflow_dispatch（原 cron '0 2 * * *'）
   workflow_dispatch:
     inputs:
       sources:

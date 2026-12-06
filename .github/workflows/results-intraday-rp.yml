@@ -10,8 +10,7 @@ name: results-intraday-rp · 欧美源赛果增量采集
 # 已完整入库的场次幂等跳过；漏抓的场次下一轮（含昨天的滚动窗口）自动补上。
 # 完整性校验在本地脚本完成：只放前三名 / 名次缺号 / 人气未齐 → partial 不入库，下轮重抓。
 on:
-  schedule:
-    - cron: '0 0,6,12 * * *'
+  # [test] 移除 schedule：改由洛杉矶 VPS 定时派发 workflow_dispatch（原 cron '0 0,6,12 * * *'）
   workflow_dispatch:
 
 permissions:

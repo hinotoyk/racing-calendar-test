@@ -1,4 +1,5 @@
 name: update-data · 全量采集（欧美源）
+run-name: update-rp · ${{ inputs.slot || 'cron' }}
 
 # 欧美源全量：Racing Post（经 Sporting Life）出馬表 → 构建 → 落库 data/ → 重新部署 Pages
 #
@@ -32,11 +33,15 @@ name: update-data · 全量采集（欧美源）
 # 前置要求：Settings → Pages → Source = GitHub Actions；
 #           Settings → Actions → General → Workflow permissions = Read and write permissions
 on:
-  schedule:
-    - cron: '0 5 * * *'    # 档1 兜底 · 名义英国 05:00 / 典型实际 13:48
-    - cron: '0 9 * * *'    # 档2 校正 · 典型实际 17:48
-    - cron: '0 12 * * *'   # 档3 全景 · 典型实际 20:48
+  # [test] 移除 schedule：改由洛杉矶 VPS 定时派发 workflow_dispatch
+  #   原 cron：'0 5 * * *'(档1) / '0 9 * * *'(档2) / '0 12 * * *'(档3)
+  #   VPS 派发时按档位传 slot=slot1/slot2/slot3，用于区分 backfill 与 concurrency 组
   workflow_dispatch:
+    inputs:
+      slot:
+        description: '档位 slot1/slot2/slot3（仅 slot1 跑 pending 回填）'
+        type: string
+        default: 'slot1'
 
 permissions:
   contents: write   # 提交数据（data/races、data/pedigree、data/silks）
@@ -51,7 +56,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 180  # RP 120 + backfill 60 + build 15 的并集余量（平台上限 360min）
     concurrency:
-      group: rp-${{ github.event.schedule || 'manual' }}
+      group: rp-${{ inputs.slot || github.event.schedule || 'manual' }}
       cancel-in-progress: false
     outputs:
       changed: ${{ steps.commit.outputs.changed }}
@@ -93,7 +98,7 @@ jobs:
       # 只在档1（05:00Z）跑：此时前一夜的美洲夜场刚跑完，结果页齐备；三档都跑只会对尚未
       # 开跑的场次反复撞 404，白耗请求。
       - name: Backfill pending RP racecards
-        if: github.event_name == 'workflow_dispatch' || github.event.schedule == '0 5 * * *'
+        if: inputs.slot == 'slot1' || github.event.schedule == '0 5 * * *'
         timeout-minutes: 60
         continue-on-error: true
         run: node src/backfill-rp-pending.js --delay 900 2>&1 | tee -a test-logs/rp.log
