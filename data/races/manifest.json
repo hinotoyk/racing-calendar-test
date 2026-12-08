@@ -1,6 +1,6 @@
 {
   "schema": "jbis.race.manifest/v1",
-  "updatedAt": "2026-12-08T09:11:37.369Z",
+  "updatedAt": "2026-12-08T15:04:28.303Z",
   "dates": {
     "2026-10-22": {
       "218": {
@@ -11158,7 +11158,7 @@
         "decoded": 6,
         "runners": 57,
         "status": "ok",
-        "capturedAt": "2026-12-08T09:11:24.135Z"
+        "capturedAt": "2026-12-08T15:04:28.243Z"
       },
       "rp:296": {
         "source": "racingpost",
@@ -11171,7 +11171,7 @@
         "decoded": 9,
         "runners": 93,
         "status": "ok",
-        "capturedAt": "2026-12-08T09:11:24.145Z"
+        "capturedAt": "2026-12-08T15:04:28.251Z"
       },
       "rp:292": {
         "source": "racingpost",
@@ -11184,7 +11184,7 @@
         "decoded": 9,
         "runners": 93,
         "status": "ok",
-        "capturedAt": "2026-12-08T09:11:24.155Z"
+        "capturedAt": "2026-12-08T15:04:28.259Z"
       },
       "rp:341": {
         "source": "racingpost",
@@ -11197,7 +11197,7 @@
         "decoded": 8,
         "runners": 91,
         "status": "ok",
-        "capturedAt": "2026-12-08T09:11:24.164Z"
+        "capturedAt": "2026-12-08T15:04:28.267Z"
       },
       "rp:76": {
         "source": "racingpost",
@@ -11210,7 +11210,7 @@
         "decoded": 8,
         "runners": 102,
         "status": "ok",
-        "capturedAt": "2026-12-08T09:11:24.176Z"
+        "capturedAt": "2026-12-08T15:04:28.275Z"
       },
       "rp:100": {
         "source": "racingpost",
@@ -11223,7 +11223,7 @@
         "decoded": 8,
         "runners": 78,
         "status": "ok",
-        "capturedAt": "2026-12-08T09:11:24.183Z"
+        "capturedAt": "2026-12-08T15:04:28.280Z"
       },
       "rp:121": {
         "source": "racingpost",
@@ -11236,7 +11236,7 @@
         "decoded": 7,
         "runners": 84,
         "status": "ok",
-        "capturedAt": "2026-12-08T09:11:24.189Z"
+        "capturedAt": "2026-12-08T15:04:28.286Z"
       },
       "rp:195": {
         "source": "racingpost",
@@ -11246,10 +11246,10 @@
         "timeZone": "Europe/London",
         "localTimeZone": "Europe/Paris",
         "races": 8,
-        "decoded": 5,
+        "decoded": 8,
         "runners": 94,
         "status": "ok",
-        "capturedAt": "2026-12-08T09:11:24.196Z"
+        "capturedAt": "2026-12-08T15:04:28.293Z"
       },
       "rp:145": {
         "source": "racingpost",
@@ -11262,7 +11262,7 @@
         "decoded": 8,
         "runners": 113,
         "status": "ok",
-        "capturedAt": "2026-12-08T09:11:24.204Z"
+        "capturedAt": "2026-12-08T15:04:28.300Z"
       },
       "rp:196": {
         "source": "racingpost",
