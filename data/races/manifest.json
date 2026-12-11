@@ -1,6 +1,6 @@
 {
   "schema": "jbis.race.manifest/v1",
-  "updatedAt": "2026-12-11T15:06:27.747Z",
+  "updatedAt": "2026-12-11T20:06:43.460Z",
   "dates": {
     "2026-10-22": {
       "218": {
@@ -11801,7 +11801,7 @@
         "decoded": 7,
         "runners": 48,
         "status": "ok",
-        "capturedAt": "2026-12-11T15:06:27.616Z"
+        "capturedAt": "2026-12-11T20:06:43.349Z"
       },
       "rp:308": {
         "source": "racingpost",
@@ -11814,7 +11814,7 @@
         "decoded": 7,
         "runners": 52,
         "status": "ok",
-        "capturedAt": "2026-12-11T15:06:27.623Z"
+        "capturedAt": "2026-12-11T20:06:43.357Z"
       },
       "rp:976": {
         "source": "racingpost",
@@ -11827,7 +11827,7 @@
         "decoded": 8,
         "runners": 84,
         "status": "ok",
-        "capturedAt": "2026-12-11T15:06:27.633Z"
+        "capturedAt": "2026-12-11T20:06:43.369Z"
       },
       "rp:296": {
         "source": "racingpost",
@@ -11840,7 +11840,7 @@
         "decoded": 8,
         "runners": 77,
         "status": "ok",
-        "capturedAt": "2026-12-11T15:06:27.642Z"
+        "capturedAt": "2026-12-11T20:06:43.375Z"
       },
       "rp:338": {
         "source": "racingpost",
@@ -11853,7 +11853,7 @@
         "decoded": 7,
         "runners": 102,
         "status": "ok",
-        "capturedAt": "2026-12-11T15:06:27.654Z"
+        "capturedAt": "2026-12-11T20:06:43.383Z"
       },
       "rp:172": {
         "source": "racingpost",
@@ -11866,7 +11866,7 @@
         "decoded": 8,
         "runners": 123,
         "status": "ok",
-        "capturedAt": "2026-12-11T15:06:27.666Z"
+        "capturedAt": "2026-12-11T15:01:58.269Z"
       },
       "rp:957": {
         "source": "racingpost",
@@ -11879,7 +11879,7 @@
         "decoded": 8,
         "runners": 126,
         "status": "ok",
-        "capturedAt": "2026-12-11T15:06:27.678Z"
+        "capturedAt": "2026-12-11T20:06:43.393Z"
       },
       "rp:640": {
         "source": "racingpost",
@@ -11892,7 +11892,7 @@
         "decoded": 8,
         "runners": 79,
         "status": "ok",
-        "capturedAt": "2026-12-11T15:06:27.686Z"
+        "capturedAt": "2026-12-11T15:02:29.858Z"
       },
       "rp:77": {
         "source": "racingpost",
@@ -11905,7 +11905,7 @@
         "decoded": 8,
         "runners": 121,
         "status": "ok",
-        "capturedAt": "2026-12-11T15:06:27.698Z"
+        "capturedAt": "2026-12-11T20:06:43.402Z"
       },
       "rp:147": {
         "source": "racingpost",
@@ -11918,7 +11918,7 @@
         "decoded": 10,
         "runners": 149,
         "status": "ok",
-        "capturedAt": "2026-12-11T15:06:27.713Z"
+        "capturedAt": "2026-12-11T20:06:43.414Z"
       },
       "rp:176": {
         "source": "racingpost",
@@ -11931,7 +11931,7 @@
         "decoded": 8,
         "runners": 94,
         "status": "ok",
-        "capturedAt": "2026-12-11T06:13:15.176Z"
+        "capturedAt": "2026-12-11T20:06:43.420Z"
       },
       "rp:258": {
         "source": "racingpost",
@@ -11944,7 +11944,7 @@
         "decoded": 8,
         "runners": 69,
         "status": "ok",
-        "capturedAt": "2026-12-11T06:17:16.630Z"
+        "capturedAt": "2026-12-11T20:06:43.425Z"
       },
       "rp:187": {
         "source": "racingpost",
@@ -11957,7 +11957,7 @@
         "decoded": 9,
         "runners": 65,
         "status": "ok",
-        "capturedAt": "2026-12-11T15:06:27.721Z"
+        "capturedAt": "2026-12-11T20:06:43.429Z"
       },
       "rp:39": {
         "source": "racingpost",
@@ -11970,7 +11970,7 @@
         "decoded": 8,
         "runners": 66,
         "status": "ok",
-        "capturedAt": "2026-12-11T15:06:27.727Z"
+        "capturedAt": "2026-12-11T20:06:43.434Z"
       },
       "rp:922": {
         "source": "racingpost",
@@ -11983,7 +11983,7 @@
         "decoded": 7,
         "runners": 58,
         "status": "ok",
-        "capturedAt": "2026-12-11T09:04:47.181Z"
+        "capturedAt": "2026-12-11T20:06:43.438Z"
       },
       "rp:46": {
         "source": "racingpost",
@@ -11996,7 +11996,7 @@
         "decoded": 10,
         "runners": 96,
         "status": "ok",
-        "capturedAt": "2026-12-11T06:27:56.223Z"
+        "capturedAt": "2026-12-11T20:06:43.444Z"
       },
       "rp:57": {
         "source": "racingpost",
@@ -12009,7 +12009,7 @@
         "decoded": 9,
         "runners": 74,
         "status": "ok",
-        "capturedAt": "2026-12-11T15:06:27.738Z"
+        "capturedAt": "2026-12-11T20:06:43.449Z"
       },
       "rp:911": {
         "source": "racingpost",
@@ -12022,7 +12022,7 @@
         "decoded": 9,
         "runners": 85,
         "status": "ok",
-        "capturedAt": "2026-12-11T06:38:08.602Z"
+        "capturedAt": "2026-12-11T20:06:43.457Z"
       }
     },
     "2026-12-12": {
