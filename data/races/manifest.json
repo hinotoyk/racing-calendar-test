@@ -1,6 +1,6 @@
 {
   "schema": "jbis.race.manifest/v1",
-  "updatedAt": "2026-12-23T19:26:15.816Z",
+  "updatedAt": "2026-12-24T18:43:50.505Z",
   "dates": {
     "2026-10-22": {
       "218": {
@@ -14402,6 +14402,58 @@
         "runners": 75,
         "status": "ok",
         "capturedAt": "2026-12-23T19:26:15.816Z"
+      },
+      "rp:96": {
+        "source": "racingpost",
+        "venue": "Pau",
+        "country": "FR",
+        "scope": "overseas",
+        "timeZone": "Europe/London",
+        "localTimeZone": "Europe/Paris",
+        "races": 8,
+        "decoded": 8,
+        "runners": 82,
+        "status": "ok",
+        "capturedAt": "2026-12-24T18:43:50.493Z"
+      },
+      "rp:145": {
+        "source": "racingpost",
+        "venue": "Vincennes",
+        "country": "FR",
+        "scope": "overseas",
+        "timeZone": "Europe/London",
+        "localTimeZone": "Europe/Paris",
+        "races": 9,
+        "decoded": 9,
+        "runners": 123,
+        "status": "ok",
+        "capturedAt": "2026-12-24T18:43:50.499Z"
+      },
+      "rp:187": {
+        "source": "racingpost",
+        "venue": "Gulfstream",
+        "country": "USA",
+        "scope": "overseas",
+        "timeZone": "Europe/London",
+        "localTimeZone": "America/New_York",
+        "races": 10,
+        "decoded": 10,
+        "runners": 86,
+        "status": "ok",
+        "capturedAt": "2026-12-24T18:43:50.502Z"
+      },
+      "rp:57": {
+        "source": "racingpost",
+        "venue": "Tampa Bay Downs",
+        "country": "USA",
+        "scope": "overseas",
+        "timeZone": "Europe/London",
+        "localTimeZone": "America/New_York",
+        "races": 9,
+        "decoded": 9,
+        "runners": 71,
+        "status": "ok",
+        "capturedAt": "2026-12-24T18:43:50.505Z"
       }
     }
   },
