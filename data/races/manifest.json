@@ -1,6 +1,6 @@
 {
   "schema": "jbis.race.manifest/v1",
-  "updatedAt": "2026-12-24T18:43:50.505Z",
+  "updatedAt": "2026-12-25T18:39:08.743Z",
   "dates": {
     "2026-10-22": {
       "218": {
@@ -14454,6 +14454,34 @@
         "runners": 71,
         "status": "ok",
         "capturedAt": "2026-12-24T18:43:50.505Z"
+      }
+    },
+    "2026-12-25": {
+      "rp:640": {
+        "source": "racingpost",
+        "venue": "Cagnes-sur-Mer",
+        "country": "FR",
+        "scope": "overseas",
+        "timeZone": "Europe/London",
+        "localTimeZone": "Europe/Paris",
+        "races": 7,
+        "decoded": 7,
+        "runners": 65,
+        "status": "ok",
+        "capturedAt": "2026-12-25T18:39:08.739Z"
+      },
+      "rp:145": {
+        "source": "racingpost",
+        "venue": "Vincennes",
+        "country": "FR",
+        "scope": "overseas",
+        "timeZone": "Europe/London",
+        "localTimeZone": "Europe/Paris",
+        "races": 8,
+        "decoded": 8,
+        "runners": 107,
+        "status": "ok",
+        "capturedAt": "2026-12-25T18:39:08.743Z"
       }
     }
   },
