@@ -1,6 +1,6 @@
 {
   "schema": "jbis.race.manifest/v1",
-  "updatedAt": "2026-12-29T20:19:09.620Z",
+  "updatedAt": "2026-12-30T19:55:16.731Z",
   "dates": {
     "2026-10-22": {
       "218": {
@@ -15348,6 +15348,166 @@
         "runners": 66,
         "status": "ok",
         "capturedAt": "2026-12-29T20:19:09.620Z"
+      }
+    },
+    "2026-12-30": {
+      "rp:364": {
+        "source": "racingpost",
+        "venue": "Haydock",
+        "country": "ENG",
+        "scope": "overseas",
+        "timeZone": "Europe/London",
+        "localTimeZone": "Europe/London",
+        "races": 7,
+        "decoded": 7,
+        "runners": 70,
+        "status": "ok",
+        "capturedAt": "2026-12-30T19:55:16.705Z"
+      },
+      "rp:284": {
+        "source": "racingpost",
+        "venue": "Taunton",
+        "country": "ENG",
+        "scope": "overseas",
+        "timeZone": "Europe/London",
+        "localTimeZone": "Europe/London",
+        "races": 7,
+        "decoded": 7,
+        "runners": 72,
+        "status": "ok",
+        "capturedAt": "2026-12-30T19:55:16.708Z"
+      },
+      "rp:278": {
+        "source": "racingpost",
+        "venue": "Newcastle",
+        "country": "ENG",
+        "scope": "overseas",
+        "timeZone": "Europe/London",
+        "localTimeZone": "Europe/London",
+        "races": 9,
+        "decoded": 9,
+        "runners": 87,
+        "status": "ok",
+        "capturedAt": "2026-12-30T19:55:16.710Z"
+      },
+      "rp:640": {
+        "source": "racingpost",
+        "venue": "Cagnes-sur-Mer",
+        "country": "FR",
+        "scope": "overseas",
+        "timeZone": "Europe/London",
+        "localTimeZone": "Europe/Paris",
+        "races": 7,
+        "decoded": 7,
+        "runners": 95,
+        "status": "ok",
+        "capturedAt": "2026-12-30T19:55:16.713Z"
+      },
+      "rp:77": {
+        "source": "racingpost",
+        "venue": "Deauville",
+        "country": "FR",
+        "scope": "overseas",
+        "timeZone": "Europe/London",
+        "localTimeZone": "Europe/Paris",
+        "races": 8,
+        "decoded": 8,
+        "runners": 103,
+        "status": "ok",
+        "capturedAt": "2026-12-30T19:55:16.716Z"
+      },
+      "rp:939": {
+        "source": "racingpost",
+        "venue": "Pontchateau",
+        "country": "FR",
+        "scope": "overseas",
+        "timeZone": "Europe/London",
+        "localTimeZone": "Europe/Paris",
+        "races": 7,
+        "decoded": 7,
+        "runners": 112,
+        "status": "ok",
+        "capturedAt": "2026-12-30T19:55:16.719Z"
+      },
+      "rp:145": {
+        "source": "racingpost",
+        "venue": "Vincennes",
+        "country": "FR",
+        "scope": "overseas",
+        "timeZone": "Europe/London",
+        "localTimeZone": "Europe/Paris",
+        "races": 8,
+        "decoded": 8,
+        "runners": 92,
+        "status": "ok",
+        "capturedAt": "2026-12-30T19:55:16.721Z"
+      },
+      "rp:196": {
+        "source": "racingpost",
+        "venue": "Mahoning Valley",
+        "country": "USA",
+        "scope": "overseas",
+        "timeZone": "Europe/London",
+        "localTimeZone": "America/New_York",
+        "races": 9,
+        "decoded": 9,
+        "runners": 78,
+        "status": "ok",
+        "capturedAt": "2026-12-30T19:55:16.723Z"
+      },
+      "rp:57": {
+        "source": "racingpost",
+        "venue": "Tampa Bay Downs",
+        "country": "USA",
+        "scope": "overseas",
+        "timeZone": "Europe/London",
+        "localTimeZone": "America/New_York",
+        "races": 9,
+        "decoded": 9,
+        "runners": 81,
+        "status": "ok",
+        "capturedAt": "2026-12-30T19:55:16.725Z"
+      },
+      "rp:59": {
+        "source": "racingpost",
+        "venue": "Turf Paradise",
+        "country": "USA",
+        "scope": "overseas",
+        "timeZone": "Europe/London",
+        "localTimeZone": "America/New_York",
+        "races": 8,
+        "decoded": 8,
+        "runners": 69,
+        "status": "ok",
+        "capturedAt": "2026-12-30T19:55:16.727Z"
+      },
+      "rp:58": {
+        "source": "racingpost",
+        "venue": "Turfway Park",
+        "country": "USA",
+        "scope": "overseas",
+        "timeZone": "Europe/London",
+        "localTimeZone": "America/New_York",
+        "races": 3,
+        "decoded": 3,
+        "runners": 33,
+        "status": "ok",
+        "capturedAt": "2026-12-30T19:55:16.728Z"
+      }
+    },
+    "2026-12-31": {
+      "rp:58": {
+        "source": "racingpost",
+        "venue": "Turfway Park",
+        "country": "USA",
+        "scope": "overseas",
+        "timeZone": "Europe/London",
+        "localTimeZone": "America/New_York",
+        "races": 7,
+        "decoded": 7,
+        "runners": 85,
+        "status": "ok",
+        "capturedAt": "2026-12-30T19:55:16.731Z"
       }
     }
   },
